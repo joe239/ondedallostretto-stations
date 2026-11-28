@@ -37,10 +37,8 @@
     "radioakr": {
       "frequency": 91.6,
       "name": "Radio AKR",
-      "outcome": "tls-certificate-expiring",
-      "outcomes": [
-        "tls-certificate-expiring"
-      ]
+      "outcome": "healthy",
+      "outcomes": []
     },
     "radiocentovittoria": {
       "frequency": 93.5,
@@ -75,10 +73,8 @@
     "radiosirio": {
       "frequency": 98.0,
       "name": "Radio Sirio",
-      "outcome": "tls-certificate-expiring",
-      "outcomes": [
-        "tls-certificate-expiring"
-      ]
+      "outcome": "healthy",
+      "outcomes": []
     },
     "radiosole": {
       "frequency": 95.3,
