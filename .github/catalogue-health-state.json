@@ -3,10 +3,8 @@
     "dimsuono": {
       "frequency": 96.0,
       "name": "DIMSUONO",
-      "outcome": "tls-certificate-expiring",
-      "outcomes": [
-        "tls-certificate-expiring"
-      ]
+      "outcome": "healthy",
+      "outcomes": []
     },
     "febea": {
       "frequency": 100.3,
