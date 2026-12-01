@@ -53,8 +53,10 @@
     "radiodoc": {
       "frequency": 105.8,
       "name": "Radio DOC",
-      "outcome": "healthy",
-      "outcomes": []
+      "outcome": "tls-certificate-expiring",
+      "outcomes": [
+        "tls-certificate-expiring"
+      ]
     },
     "radioflash": {
       "frequency": 104.9,
@@ -141,8 +143,10 @@
     "touring104": {
       "frequency": 104.4,
       "name": "Radio Touring 104",
-      "outcome": "healthy",
-      "outcomes": []
+      "outcome": "stream-failure",
+      "outcomes": [
+        "stream-failure"
+      ]
     }
   }
 }
