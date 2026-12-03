@@ -53,10 +53,8 @@
     "radiodoc": {
       "frequency": 105.8,
       "name": "Radio DOC",
-      "outcome": "tls-certificate-expiring",
-      "outcomes": [
-        "tls-certificate-expiring"
-      ]
+      "outcome": "healthy",
+      "outcomes": []
     },
     "radioflash": {
       "frequency": 104.9,
@@ -73,8 +71,10 @@
     "radiosirio": {
       "frequency": 98.0,
       "name": "Radio Sirio",
-      "outcome": "healthy",
-      "outcomes": []
+      "outcome": "stream-failure",
+      "outcomes": [
+        "stream-failure"
+      ]
     },
     "radiosole": {
       "frequency": 95.3,
