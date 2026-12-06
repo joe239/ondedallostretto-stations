@@ -15,10 +15,8 @@
     "gammanostop": {
       "frequency": 92.5,
       "name": "Radio Gamma No Stop",
-      "outcome": "stream-failure",
-      "outcomes": [
-        "stream-failure"
-      ]
+      "outcome": "healthy",
+      "outcomes": []
     },
     "medua": {
       "frequency": 88.7,
