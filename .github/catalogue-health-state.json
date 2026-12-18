@@ -67,10 +67,8 @@
     "radioroccella": {
       "frequency": 94.8,
       "name": "Radio Roccella",
-      "outcome": "stream-failure",
-      "outcomes": [
-        "stream-failure"
-      ]
+      "outcome": "healthy",
+      "outcomes": []
     },
     "radiosirio": {
       "frequency": 98.0,
