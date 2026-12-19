@@ -73,8 +73,10 @@
     "radiosirio": {
       "frequency": 98.0,
       "name": "Radio Sirio",
-      "outcome": "healthy",
-      "outcomes": []
+      "outcome": "stream-failure",
+      "outcomes": [
+        "stream-failure"
+      ]
     },
     "radiosole": {
       "frequency": 95.3,
